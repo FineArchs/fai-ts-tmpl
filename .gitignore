@@ -1,0 +1,12 @@
+/node_modules
+/built
+/.vscode
+/coverage
+/temp
+/src/autogen
+**/*-autogen.*
+**/*.tsbuildinfo
+**/*.tsbuildInfo
+npm-debug.log
+package-lock.json
+tsdoc-metadata.json
